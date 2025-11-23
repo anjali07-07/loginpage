@@ -1,0 +1,59 @@
+// npm init -y
+// npm i express
+// creat an src folder and then new fiel index.js
+// add a path in package.json
+// [const express = require("express");
+// const app = express();
+// app.use(express.json());
+// app.get("/users", (req, res) => {
+//   res.send("user list");
+// });
+// app.post("/add-user", (req, res) => {
+//   res.send("user added in mongoDB");
+// });
+// app.listen(3000);]
+// create database 
+// use cdac2025;
+// db;
+// show collections;
+// db.createcollection("users");
+// db.users.insert()//mongoDBis alwalys store an document form
+// db.users.insert([
+//     {"name":"john","email":"john@gmail.com","password":1234},{//mongodb is not fix colum data base we can change in their is no querry so is called as schema}
+//      {"name":"abc","email":"abc@gmail.com","password":1211},
+//       {"name":"efg","email":"efg@gmail.com","password":1212},
+//        {"name":"hij","email":"hij@gmail.com","password":1255},
+// ]);
+// =>db.users.find().pretty();
+// =>db.users.find({
+//     "name":"mark"
+// }).pretty();
+// db.users.find({
+//     "password":{$gt:1234}//which is above 1234 so its is evaluted
+// })
+// =>
+// db.users.update({
+//     "name":"abc"
+// },{
+//     "name":"max","password":8999
+// });
+// =>
+// db.users.remove({
+//     "name":"max"
+// });
+
+// =>
+// npm install mongoose
+// connect it using importing 
+// const mongoose = require("mongoose");
+// mongoose.connect('mongodb://127.0.0.1:27017/test')
+//   .then(() => console.log('Connected!'));
+//   const Schema = mongoose.Schema;
+// const ObjectId = Schema.ObjectId;
+
+// const BlogPost = new Schema({
+//   author: ObjectId,
+//   title: String,
+//   body: String,
+//   date: Date
+// }); schema copy paste

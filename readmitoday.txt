@@ -1,0 +1,14 @@
+npm init -y-----we create an package json
+npm i express----nodes
+npm i nodemailer------package json
+npm i mongoose
+npm i ejs---install eja
+app.use(express.urlencoded());//for capturing form data
+//view=new terminal=bash=
+git stastus
+git add .
+git stastus
+git config //for username and email
+git config --global users.name"anjali"
+git config---global users.email"suryawanshianjali214@gmail.com
+git remote add origin https://github.com/anjali07-07/loginpage.git
